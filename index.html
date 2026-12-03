@@ -26,6 +26,8 @@ p.lead{text-align:center;margin:0 0 20px;color:#5b5670}
 .item .q{font-size:13px;color:#5b5670;margin-top:2px}
 a.btn,button{display:inline-block;border:0;border-radius:999px;background:var(--purple);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;text-decoration:none;cursor:pointer;white-space:nowrap;font-family:inherit}
 a.btn.big{display:block;text-align:center;font-size:16px;padding:14px}
+.sum{display:flex;justify-content:space-between;font-weight:700;font-size:17px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:4px 0 0}
+.sum small{display:block;font-weight:400;font-size:12px;color:#5b5670}
 .note{font-size:13px;color:#5b5670;text-align:center;margin-top:18px}
 @media (max-width:420px){.item{flex-wrap:wrap}.item a.btn{width:100%;text-align:center}}
 </style>
@@ -51,11 +53,12 @@ var items = (qs.get("products") || "").split(",").map(function(s){
   if (!p && !m) return null;
   return {id: id, q: q, t: p ? p.t : "Loola Printy Club item", u: p ? p.u : "https://www.etsy.com/listing/" + m[1], i: p ? p.i : "", pr: p ? p.p : ""};
 }).filter(Boolean);
+function money(n){ return (Math.round(parseFloat(n) * 100) / 100).toFixed(2); }
 function withCoupon(u){ return coupon ? u + (u.indexOf("?") < 0 ? "?" : "&") + "coupon=" + encodeURIComponent(coupon) : u; }
 var app = document.getElementById("app");
 if (!items.length) {
   location.replace(SHOP);
-} else if (items.length === 1 && !coupon) {
+} else if (items.length === 1 && items[0].q === 1 && !coupon) {
   location.replace(items[0].u);
 } else {
   var h = "<h1>" + (items.length === 1 ? "Your Loola pick" : "Your Loola picks") + "</h1>" +
@@ -63,9 +66,12 @@ if (!items.length) {
   if (coupon) h += "<div class='coupon'>Use this code at Etsy checkout<br><b id='cc'>" + esc(coupon) + "</b><br><button type='button' id='copy'>Copy code</button></div>";
   items.forEach(function(it){
     h += "<div class='item'>" + (it.i ? "<img src='" + esc(it.i) + "' alt=''>" : "") +
-         "<div class='info'><div class='t'>" + esc(it.t) + "</div><div class='q'>Qty " + it.q + (it.pr ? " · from $" + esc(it.pr) : "") + "</div></div>" +
+         "<div class='info'><div class='t'>" + esc(it.t) + "</div><div class='q'>Qty " + it.q + (it.pr ? " × $" + money(it.pr) + " = <b>$" + money(it.pr * it.q) + "</b>" : "") + "</div></div>" +
          "<a class='btn' target='_blank' rel='noopener' href='" + esc(withCoupon(it.u)) + "'>View on Etsy</a></div>";
   });
+  var sub = 0, known = true;
+  items.forEach(function(it){ if (it.pr) sub += parseFloat(it.pr) * it.q; else known = false; });
+  if (known) h += "<div class='sum'><span>Subtotal<small>Shipping and tax calculated at Etsy checkout</small></span><span id='subtotal'>$" + money(sub) + "</span></div>";
   app.innerHTML = h;
   var b = document.getElementById("copy");
   if (b) b.onclick = function(){ try { navigator.clipboard.writeText(coupon); b.textContent = "Copied!"; } catch(e) {} };
