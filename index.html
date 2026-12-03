@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Loola Printy Club — Checkout</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#4A90E2;--pink:#FF6FA5;--yellow:#FFC736;--cyan:#3ED6D0;--purple:#9B6FE0;--ink:#2B2640;--line:#EEEAF7;--soft:#FBFAFF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--ink);font-family:'Nunito',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:32px 16px 48px}
+.logo{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:40px;letter-spacing:.5px;text-align:center;margin:0}
+.logo span:nth-child(1){color:var(--blue)}.logo span:nth-child(2){color:var(--pink)}.logo span:nth-child(3){color:var(--yellow)}.logo span:nth-child(4){color:var(--cyan)}.logo span:nth-child(5){color:var(--purple)}
+.sub{text-align:center;font-size:13px;letter-spacing:4px;font-weight:700;margin:-6px 0 24px;color:var(--ink)}
+h1{font-family:'Baloo 2',sans-serif;font-size:24px;margin:0 0 6px;text-align:center}
+p.lead{text-align:center;margin:0 0 20px;color:#5b5670}
+.coupon{background:#fff;border:2px dashed var(--pink);border-radius:14px;padding:14px;text-align:center;margin:0 0 20px}
+.coupon b{font-size:20px;letter-spacing:2px}
+.coupon button{margin-top:8px}
+.item{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px}
+.item img{width:72px;height:72px;object-fit:cover;border-radius:12px;flex:none;background:var(--line)}
+.item .info{flex:1;min-width:0}
+.item .t{font-weight:700;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .q{font-size:13px;color:#5b5670;margin-top:2px}
+a.btn,button{display:inline-block;border:0;border-radius:999px;background:var(--purple);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;text-decoration:none;cursor:pointer;white-space:nowrap;font-family:inherit}
+a.btn.big{display:block;text-align:center;font-size:16px;padding:14px}
+.note{font-size:13px;color:#5b5670;text-align:center;margin-top:18px}
+@media (max-width:420px){.item{flex-wrap:wrap}.item a.btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="logo"><span>L</span><span>o</span><span>o</span><span>l</span><span>a</span></p>
+  <p class="sub">PRINTY CLUB</p>
+  <div id="app"><h1>Taking you to Etsy…</h1><p class="lead">One moment, please.</p></div>
+  <p class="note">Every Loola piece is sold and shipped through our official Etsy shop.<br><a href="https://loolaclub.etsy.com">loolaclub.etsy.com</a></p>
+</div>
+<script>
+var P = {"LPC-ETSY-4607178260": {"t": "Minimalist Nativity Set with Christmas Tree, Tray & Tea Light Holder, Boho Modern Holy Family Scene, Neutral Scandinavian Christmas Decor", "u": "https://www.etsy.com/listing/4607178260/minimalist-nativity-set-with-christmas", "i": "https://i.etsystatic.com/67576730/r/il/65a925/8834959971/il_fullxfull.8834959971_le0t.jpg", "p": "9.00"}, "LPC-ETSY-4596918983": {"t": "Pug and Chihuahua Clicker Keychain Set with Mini Dog House, Food & Water Bowls, Dog Lover Gift", "u": "https://www.etsy.com/listing/4596918983/pug-and-chihuahua-clicker-keychain-set", "i": "https://i.etsystatic.com/67576730/r/il/97a8bf/8888651467/il_fullxfull.8888651467_jeha.jpg", "p": "6.86"}, "LPC-ETSY-4596875475": {"t": "Personalized Name Fidget Clicker Keyboard, Name Bag Charm, Custom Letter Keycaps Gift", "u": "https://www.etsy.com/listing/4596875475/custom-name-keychain-mechanical-keyboard", "i": "https://i.etsystatic.com/67576730/r/il/a1f7ca/8799075879/il_fullxfull.8799075879_n0yo.jpg", "p": "1.49"}, "LPC-ETSY-4622927476": {"t": "Personalized Name Clicker Keychain, Single or 5 Pack, Custom Fidget Clicker, Soccer Team Gifts in Bulk, Guest Favors with Name Tag and Card", "u": "https://www.etsy.com/listing/4622927476/personalized-name-clicker-keychain", "i": "https://i.etsystatic.com/67576730/r/il/c8c5cd/9010536763/il_fullxfull.9010536763_hrw3.jpg", "p": "6.74"}, "LPC-ETSY-4604933060": {"t": "Ho Ho Ho Christmas Decor, Santa Hat Standing Sign and Hanging Door Wreath, Holiday Shelf Sitter", "u": "https://www.etsy.com/listing/4604933060/ho-ho-ho-christmas-decor-santa-hat", "i": "https://i.etsystatic.com/67576730/r/il/2459a4/8808589967/il_fullxfull.8808589967_d2ue.jpg", "p": "14.68"}, "LPC-ETSY-4581210413": {"t": "Mushroom Tic Tac Toe Game with Storage, Woodland Coffee Table Game, Cottagecore Decor, Travel Board Game, Housewarming Gift", "u": "https://www.etsy.com/listing/4581210413/loola-3d-printed-lunch-box-clicker", "i": "https://i.etsystatic.com/67576730/r/il/628b35/8632436630/il_fullxfull.8632436630_2qjx.jpg", "p": "14.60"}, "LPC-ETSY-4627972855": {"t": "Small Nativity Set with LED Candle Holder, Holy Family Statue & White Christmas Tree on Caramel Tray, Christ Centered Christmas Manger Scene", "u": "https://www.etsy.com/listing/4627972855/small-nativity-set-with-led-candle", "i": "https://i.etsystatic.com/67576730/r/il/18399d/8994220921/il_fullxfull.8994220921_pnaz.jpg", "p": "10.93"}, "LPC-ETSY-4585876778": {"t": "Breakfast Fidget Clicker Keychain Set, Egg Toast Bacon Avocado, Mechanical Switch Clicker", "u": "https://www.etsy.com/listing/4585876778/breakfast-fidget-clicker-keychain-egg", "i": "https://i.etsystatic.com/67576730/r/il/ab0f02/8675366273/il_fullxfull.8675366273_rumd.jpg", "p": "4.42"}, "LPC-ETSY-4584541027": {"t": "Avocado Fidget Clicker, Satisfying Mechanical Keyboard Switch Desk Clicker", "u": "https://www.etsy.com/listing/4584541027/3d-printed-avocado-clicker-fidget-toy", "i": "https://i.etsystatic.com/67576730/r/il/8b586b/8642014813/il_fullxfull.8642014813_m7dl.jpg", "p": "5.14"}, "LPC-ETSY-4605835565": {"t": "Personalized Christmas Name Keychain, Keyboard Clicker Fidget, Custom Stocking Stuffer Gift", "u": "https://www.etsy.com/listing/4605835565/custom-name-keychain-mechanical-keyboard", "i": "https://i.etsystatic.com/67576730/r/il/6b34ad/8812779485/il_fullxfull.8812779485_cc8b.jpg", "p": "1.50"}, "LPC-ETSY-4622934806": {"t": "Gingerbread House Advent Calendar with 25 Drawers, Reusable Christmas Countdown, Fillable Holiday Decor & Family Tradition Gift", "u": "https://www.etsy.com/listing/4622934806/gingerbread-house-advent-calendar-with", "i": "https://i.etsystatic.com/67576730/r/il/7e8d57/8904655704/il_fullxfull.8904655704_2jxq.jpg", "p": "93.39"}, "LPC-ETSY-4609791057": {"t": "Christmas Candy Box and Fillable Ornament, Santa, Gingerbread and Tree Gift Holder, Kawaii Treat Container, Stocking Stuffer", "u": "https://www.etsy.com/listing/4609791057/christmas-candy-box-santa-gingerbread", "i": "https://i.etsystatic.com/67576730/r/il/e8b2e9/8798766584/il_fullxfull.8798766584_30ph.jpg", "p": "2.87"}, "LPC-ETSY-4610998491": {"t": "Gingerbread House Display Shelf with Christmas Clickers, Snowman and Puppy Fidget Figurines, Kawaii Christmas Decor", "u": "https://www.etsy.com/listing/4610998491/gingerbread-house-display-shelf-with", "i": "https://i.etsystatic.com/67576730/r/il/fa4aca/8854517641/il_fullxfull.8854517641_6aks.jpg", "p": "7.66"}, "LPC-ETSY-4615103691": {"t": "Honeycomb Christmas Ornaments, Bell, Snowman, Angel and Tree Hanging Ornament Set, Scandinavian Paper Look Tree Decor", "u": "https://www.etsy.com/listing/4615103691/honeycomb-christmas-ornaments-bell", "i": "https://i.etsystatic.com/67576730/r/il/17ff97/8887945791/il_fullxfull.8887945791_lhkx.jpg", "p": "10.67"}, "LPC-ETSY-4610571231": {"t": "17 Pcs Scandinavian Christmas Ornament, Angel Reindeer Gingerbread House Tree Ornaments, Neutral Boho Christmas Tree Decor", "u": "https://www.etsy.com/listing/4610571231/17-pcs-scandinavian-christmas-ornament", "i": "https://i.etsystatic.com/67576730/r/il/b518d8/8850628759/il_fullxfull.8850628759_blmb.jpg", "p": "10.68"}, "LPC-ETSY-4585445880": {"t": "Mini Toaster Fidget Clicker Keychain, Pop-Up Toast Clicker, Kawaii Breakfast Charm", "u": "https://www.etsy.com/listing/4585445880/toaster-fidget-clicker-keychain-3d", "i": "https://i.etsystatic.com/67576730/r/il/06fe84/8647567775/il_fullxfull.8647567775_ejsc.jpg", "p": "7.11"}, "LPC-ETSY-4589097403": {"t": "Articulated Flexi Animal Figures, Axolotl and Friends, Desk Collectibles", "u": "https://www.etsy.com/listing/4589097403/flexi-animal-fidget-toy-articulated", "i": "https://i.etsystatic.com/67576730/r/il/70667c/8676036829/il_fullxfull.8676036829_4rjk.jpg", "p": "3.00"}, "LPC-ETSY-4589003460": {"t": "Halloween Ghost Fidget Clicker, Mechanical Switch Desk Clicker, Pumpkin, Witch, Cauldron", "u": "https://www.etsy.com/listing/4589003460/ghost-fidget-clicker-halloween", "i": "https://i.etsystatic.com/67576730/r/il/706211/8678364803/il_fullxfull.8678364803_goaz.jpg", "p": "13.84"}, "LPC-ETSY-4588136685": {"t": "Woodland Critter Cottage, Fairy House Trinket Box with Pond and Flexi Animals (3D Printed)", "u": "https://www.etsy.com/listing/4588136685/tree-stump-house-diorama-for-flexi", "i": "https://i.etsystatic.com/67576730/r/il/8b8374/8668188787/il_fullxfull.8668188787_1r4w.jpg", "p": "11.36"}, "LPC-ETSY-4581507807": {"t": "Dinosaur Lunchbox Fidget Clicker, Mechanical Keyboard Switch Desk Accessory", "u": "https://www.etsy.com/listing/4581507807/loola-3d-printed-lunch-box-clicker", "i": "https://i.etsystatic.com/67576730/r/il/83725a/8594284890/il_fullxfull.8594284890_1lgf.jpg", "p": "13.50"}};
+var SHOP = "https://loolaclub.etsy.com";
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var qs = new URLSearchParams(location.search);
+var coupon = (qs.get("coupon") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
+var items = (qs.get("products") || "").split(",").map(function(s){
+  var parts = s.trim().split(":"); var id = parts[0]; var q = parseInt(parts[1], 10) || 1;
+  if (!id) return null;
+  var p = P[id];
+  var m = /^LPC-ETSY-(\d+)$/.exec(id);
+  if (!p && !m) return null;
+  return {id: id, q: q, t: p ? p.t : "Loola Printy Club item", u: p ? p.u : "https://www.etsy.com/listing/" + m[1], i: p ? p.i : "", pr: p ? p.p : ""};
+}).filter(Boolean);
+function withCoupon(u){ return coupon ? u + (u.indexOf("?") < 0 ? "?" : "&") + "coupon=" + encodeURIComponent(coupon) : u; }
+var app = document.getElementById("app");
+if (!items.length) {
+  location.replace(SHOP);
+} else if (items.length === 1 && !coupon) {
+  location.replace(items[0].u);
+} else {
+  var h = "<h1>" + (items.length === 1 ? "Your Loola pick" : "Your Loola picks") + "</h1>" +
+          "<p class='lead'>Tap each item to finish your order on Etsy" + (items.length > 1 ? " (one tab per item)." : ".") + "</p>";
+  if (coupon) h += "<div class='coupon'>Use this code at Etsy checkout<br><b id='cc'>" + esc(coupon) + "</b><br><button type='button' id='copy'>Copy code</button></div>";
+  items.forEach(function(it){
+    h += "<div class='item'>" + (it.i ? "<img src='" + esc(it.i) + "' alt=''>" : "") +
+         "<div class='info'><div class='t'>" + esc(it.t) + "</div><div class='q'>Qty " + it.q + (it.pr ? " · from $" + esc(it.pr) : "") + "</div></div>" +
+         "<a class='btn' target='_blank' rel='noopener' href='" + esc(withCoupon(it.u)) + "'>View on Etsy</a></div>";
+  });
+  app.innerHTML = h;
+  var b = document.getElementById("copy");
+  if (b) b.onclick = function(){ try { navigator.clipboard.writeText(coupon); b.textContent = "Copied!"; } catch(e) {} };
+}
+</script>
+</body>
+</html>
